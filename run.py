@@ -1,0 +1,1 @@
+print("Linux is cool")
